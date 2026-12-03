@@ -4,7 +4,6 @@ I'm a 15 from the Uk with one year of experience in python and I am currently le
 Current knowledge:
 - Python
 - A little SQL
-If you have any questions or enquiries please reach out to my email.
 # 
 Links:
 - Email: raggedhedge5@gmail.com
@@ -12,5 +11,7 @@ Links:
 - Discord Link: https://discord.com/users/1276249130938798175
 - Discord User: Mi14s
 - Modrinth: https://modrinth.com/user/Mi14s
-
+#
+If you have any questions or enquiries please reach out to my email.
+#
 That's about it!
