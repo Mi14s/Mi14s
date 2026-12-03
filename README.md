@@ -9,3 +9,6 @@ If you have any questions or enquiries please reach out to my email.
 - Github: Your looking at it
 - Discord Link: https://discord.com/users/1276249130938798175
 - Discord User: Mi14s
+- Modrinth: https://modrinth.com/user/Mi14s
+
+That's about it!
