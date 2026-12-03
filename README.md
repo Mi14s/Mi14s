@@ -6,6 +6,7 @@ Current knowledge:
 - A little SQL
 If you have any questions or enquiries please reach out to my email.
 # 
+Links:
 - Email: raggedhedge5@gmail.com
 - Github: Your looking at it
 - Discord Link: https://discord.com/users/1276249130938798175
