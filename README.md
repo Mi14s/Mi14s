@@ -1,5 +1,5 @@
 # About Me:
-I'm a 15 from the Uk with one year of experience in python and I am currently learning several other languages. I'm not sure what career path I see myself going down but I enjoy programming and would love to work in the programming space.
+I'm a 15 with about one year of experience in python and I am currently learning several other languages. I'm not sure what career path I see myself going down but I enjoy programming and would love to work in the programming space.
 #
 Current knowledge:
 - Python
